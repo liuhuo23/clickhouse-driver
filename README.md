@@ -649,7 +649,7 @@ This is an **original project**. It references the [ClickHouse HTTP interface do
 | Resource | Link | License |
 | -------- | ---- | ------- |
 | ClickHouse (reference) | https://clickhouse.com/docs/en/interfaces/http | Apache-2.0 |
-| This project | — | Apache-2.0 |
+| This project | — | MITNC-1.0 |
 
 ## Limitations
 
